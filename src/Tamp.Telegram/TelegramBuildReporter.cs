@@ -40,7 +40,7 @@ public sealed class TelegramBuildReporter : IBuildReporter
     /// </summary>
     /// <param name="botToken">Telegram bot HTTP API token from BotFather.</param>
     /// <param name="chatId">Target chat / channel id (numeric, possibly negative for groups).</param>
-    /// <param name="buildLabel">Optional human-readable label (e.g. <c>"tamp-beacon"</c> or <c>"main-ci"</c>) prepended to every message so adopters notifying from multiple builds can distinguish them.</param>
+    /// <param name="buildLabel">Optional human-readable label (e.g. <c>"nightly"</c> or <c>"main-ci"</c>) prepended to every message so adopters notifying from multiple builds can distinguish them.</param>
     public TelegramBuildReporter(Secret botToken, string chatId, string? buildLabel = null)
     {
         if (string.IsNullOrWhiteSpace(chatId)) throw new System.ArgumentException("chatId is required", nameof(chatId));
